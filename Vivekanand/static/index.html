@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VivekReels — Swami Vivekananda Teaching-to-Reel Generator</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+/* VivekReels — Swami Vivekananda Teaching-to-Reel Generator
+   Design System: Modern Dark Slate & Saffron/Gold Radiance
+   Typography: Plus Jakarta Sans, Cinzel, Noto Sans Indic scripts
+*/
+
+:root {
+  --bg-primary: #0b0f17;
+  --bg-secondary: #131b26;
+  --bg-tertiary: #1a2536;
+  --bg-card: rgba(26, 37, 54, 0.75);
+  
+  --accent-saffron: #f59e0b;
+  --accent-saffron-light: #fbbf24;
+  --accent-saffron-glow: rgba(245, 158, 11, 0.25);
+  --accent-gold: #d97706;
+  --accent-vermilion: #ea580c;
+  
+  --accent-cyan: #06b6d4;
+  --accent-emerald: #10b981;
+  --accent-ruby: #ef4444;
+  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(245, 158, 11, 0.4);
+  
+  --phone-width: 320px;
+  --phone-height: 640px;
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Cinzel', Georgia, serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Header */
+.studio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: rgba(11, 15, 23, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 28px;
+  filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.5));
+}
+
+.logo-title {
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff 0%, var(--accent-saffron-light) 60%, var(--accent-vermilion) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+}
+
+.guardrail-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 12px;
+  color: #34d399;
+}
+
+.pill-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #10b981;
+  animation: pulse-dot 2s infinite ease-in-out;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Layout */
+.studio-container {
+  display: grid;
+  grid-template-columns: 460px 1fr;
+  gap: 24px;
+  padding: 24px;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1180px) {
+  .studio-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Control Panel */
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.step-num {
+  background: linear-gradient(135deg, var(--accent-saffron), var(--accent-vermilion));
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 0 0 10px var(--accent-saffron-glow);
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.section-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.form-control {
+  width: 100%;
+  background: rgba(11, 15, 23, 0.6);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--accent-saffron);
+  box-shadow: 0 0 0 3px var(--accent-saffron-glow);
+}
+
+.custom-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f59e0b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+.grid-2-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Citation Showcase Box */
+.citation-badge-box {
+  background: rgba(245, 158, 11, 0.05);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.citation-status-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent-saffron-light);
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.citation-quote-preview {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--text-main);
+  line-height: 1.4;
+  margin-bottom: 8px;
+  padding-left: 8px;
+  border-left: 2px solid var(--accent-saffron);
+}
+
+.citation-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.meta-tag {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--accent-saffron-light);
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Custom quote toggle */
+.btn-text-link {
+  background: none;
+  border: none;
+  color: var(--accent-saffron);
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+  padding: 4px 0;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.btn-text-link:hover {
+  text-decoration: underline;
+}
+
+.custom-quote-fields {
+  margin-top: 10px;
+  padding: 12px;
+  background: rgba(11, 15, 23, 0.5);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-subtle);
+}
+
+.verification-feedback {
+  margin-top: 8px;
+  font-size: 12px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  display: none;
+}
+
+.verification-feedback.verified {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  display: block;
+}
+
+.verification-feedback.warning {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  display: block;
+}
+
+/* Presets Row */
+.presets-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.presets-label {
+  width: 100%;
+  font-size: 11px;
+  color: var(--text-dim);
+  font-weight: 600;
+}
+
+.preset-chip {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.preset-chip:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-main);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.preset-chip.active {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: var(--accent-saffron);
+  color: var(--accent-saffron-light);
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.5);
+}
+
+.btn-secondary {
+  background: var(--bg-tertiary);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-outline:hover {
+  color: var(--text-main);
+  border-color: var(--accent-saffron);
+}
+
+.btn-sm {
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.btn-lg {
+  font-size: 15px;
+  padding: 12px 20px;
+  font-weight: 700;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Right Panel: Preview Area */
+.preview-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.export-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  background: var(--accent-saffron);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--accent-saffron);
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.studio-workarea {
+  display: grid;
+  grid-template-columns: var(--phone-width) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .studio-workarea {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 9:16 PHONE MOCKUP */
+.phone-mockup-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.phone-frame {
+  width: var(--phone-width);
+  height: var(--phone-height);
+  background: #000;
+  border-radius: 40px;
+  padding: 12px;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.8), 0 0 0 2px #262e3d;
+  position: relative;
+  border: 4px solid #1e2633;
+}
+
+.phone-speaker {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: #2b3442;
+  border-radius: 3px;
+  z-index: 10;
+}
+
+.phone-camera-lens {
+  position: absolute;
+  top: 17px;
+  left: calc(50% + 40px);
+  width: 7px;
+  height: 7px;
+  background: #19202a;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #000;
+}
+
+/* Screen Status Bar */
+.screen-status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px 4px 18px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  z-index: 5;
+  background: linear-gradient(180deg, rgba(0,0,0,0.6) 0%, transparent 100%);
+}
+
+.status-icons {
+  display: flex;
+  gap: 4px;
+  font-size: 10px;
+}
+
+/* Visual Canvas Layer */
+.screen-visual-canvas {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 30%, #311c0c 0%, #0d0f14 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.visual-gradient-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.1) 40%, rgba(0,0,0,0.85) 100%);
+  z-index: 1;
+}
+
+/* Canvas Art */
+.canvas-art-container {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 90%;
+}
+
+.scene-illustration-icon {
+  font-size: 64px;
+  filter: drop-shadow(0 0 25px rgba(245, 158, 11, 0.6));
+  animation: float-icon 4s ease-in-out infinite;
+}
+
+@keyframes float-icon {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.scene-visual-cue {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-block;
+  margin-top: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Top Citation Banner */
+.reel-source-banner {
+  position: relative;
+  z-index: 3;
+  align-self: flex-start;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(245, 158, 11, 0.5);
+  border-radius: 9999px;
+  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.banner-badge {
+  background: var(--accent-saffron);
+  color: #000;
+  font-weight: 800;
+  font-size: 8px;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.banner-source-text {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Kinetic Captions */
+.kinetic-caption-container {
+  position: relative;
+  z-index: 3;
+  margin-top: auto;
+  margin-bottom: 30px;
+  padding-right: 40px;
+}
+
+.caption-sticker {
+  display: inline-block;
+  background: #ef4444;
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transform: rotate(-2deg);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  animation: pop-sticker 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes pop-sticker {
+  0% { transform: scale(0.6) rotate(-10deg); opacity: 0; }
+  100% { transform: scale(1) rotate(-2deg); opacity: 1; }
+}
+
+.kinetic-caption-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.35;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9), 0 0 1px #000;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 6px 10px;
+  border-radius: 8px;
+  border-left: 3px solid var(--accent-saffron);
+  transition: all 0.2s;
+}
+
+/* Micro action pill */
+.reel-microaction-pill {
+  position: relative;
+  z-index: 3;
+  background: rgba(16, 185, 129, 0.9);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+}
+
+.pill-bolt {
+  display: block;
+  font-weight: 800;
+  font-size: 9px;
+  text-transform: uppercase;
+  color: #042f2e;
+}
+
+.pill-content {
+  font-weight: 700;
+}
+
+/* Reel Social Sidebar */
+.reel-social-sidebar {
+  position: absolute;
+  right: 10px;
+  bottom: 60px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.social-icon-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.social-icon-btn .icon {
+  font-size: 18px;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.6));
+}
+
+.social-icon-btn .count {
+  font-size: 10px;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+}
+
+.audio-disc-spin {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #111;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  animation: spin-disc 4s linear infinite;
+}
+
+@keyframes spin-disc {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Bottom info */
+.reel-bottom-info {
+  position: relative;
+  z-index: 3;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.creator-tag {
+  font-weight: 700;
+  color: #fff;
+}
+
+.reel-sound-track {
+  font-size: 9px;
+  color: var(--accent-saffron-light);
+}
+
+/* Phone Player Controls Strip */
+.phone-player-controls {
+  background: #0b0f17;
+  padding: 8px 12px 10px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.timeline-bar-wrapper {
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.timeline-slider {
+  width: 100%;
+  height: 4px;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.timeline-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent-saffron);
+  cursor: pointer;
+  box-shadow: 0 0 6px var(--accent-saffron);
+}
+
+.scene-markers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  pointer-events: none;
+}
+
+.player-buttons-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-play-toggle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-saffron);
+  border: none;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.time-readout {
+  font-size: 10px;
+  font-family: monospace;
+  color: var(--text-muted);
+}
+
+.audio-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.btn-audio-toggle {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-size: 9px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-audio-toggle.active {
+  background: rgba(245, 158, 11, 0.2);
+  color: var(--accent-saffron-light);
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+/* Beat-by-Beat Scene Breakdown (Right of Phone) */
+.scene-cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.breakdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 4px;
+}
+
+.breakdown-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.timing-badge {
+  font-size: 11px;
+  background: var(--bg-tertiary);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.scenes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 590px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.scenes-list::-webkit-scrollbar {
+  width: 5px;
+}
+.scenes-list::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+}
+
+.scene-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.scene-card:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateX(2px);
+}
+
+.scene-card.active-scene {
+  border-color: var(--accent-saffron);
+  box-shadow: 0 0 15px var(--accent-saffron-glow);
+  background: rgba(245, 158, 11, 0.05);
+}
+
+.scene-card.quote-scene {
+  border-left: 4px solid var(--accent-saffron);
+}
+
+.scene-card.action-scene {
+  border-left: 4px solid var(--accent-emerald);
+}
+
+.scene-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.scene-title-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.scene-badge-pill {
+  background: var(--bg-primary);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--accent-saffron);
+}
+
+.scene-time-pill {
+  font-size: 10px;
+  font-family: monospace;
+  color: var(--text-dim);
+}
+
+.scene-spoken-box {
+  background: rgba(11, 15, 23, 0.4);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.spoken-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.scene-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.meta-field strong {
+  color: var(--text-main);
+}
+
+.ai-prompt-box {
+  margin-top: 8px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-family: monospace;
+  color: #7dd3fc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-copy-prompt {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.btn-copy-prompt:hover {
+  color: #fff;
+}
+
+/* Modals */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  padding: 20px;
+}
+
+.modal-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-icon {
+  font-size: 20px;
+}
+
+.modal-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-close-modal {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+.modal-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.helper-text {
+  display: block;
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+.modal-footer-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.guardrail-results {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+}
+
+.guardrail-results.verified {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid #10b981;
+  color: #a7f3d0;
+}
+
+.guardrail-results.warning {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fecaca;
+}
+
+.famous-false-quotes {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.famous-false-quotes h4 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent-saffron);
+  margin-bottom: 8px;
+}
+
+.fake-quotes-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.fake-quotes-list li {
+  background: rgba(11, 15, 23, 0.5);
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.fake-quotes-list strong {
+  display: block;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.fake-quotes-list span {
+  color: #f87171;
+  font-size: 11px;
+}
+
+/* Teleprompter Fullscreen Mode */
+.teleprompter-overlay {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+}
+
+.teleprompter-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #111;
+  border-bottom: 1px solid #222;
+}
+
+.prompter-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.prompter-wpm {
+  font-size: 12px;
+  color: var(--accent-saffron);
+  font-family: monospace;
+}
+
+.prompter-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.teleprompter-viewport {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+  padding: 40px 10%;
+  scroll-behavior: smooth;
+}
+
+.teleprompter-viewport.mirrored {
+  transform: scaleX(-1);
+}
+
+.prompter-reading-line {
+  position: fixed;
+  top: 40%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 0 10px var(--accent-saffron);
+  pointer-events: none;
+}
+
+.teleprompter-content {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  padding-bottom: 60vh;
+}
+
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cinzel:wght@600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="studio-header">
+    <div class="header-left">
+      <div class="logo-badge">
+        <span class="logo-icon">🕉️</span>
+        <div>
+          <h1 class="logo-title">VivekReels</h1>
+          <p class="logo-sub">Teaching-to-Reel Generator • 30-60s Short-Form Studio</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="header-center">
+      <div class="guardrail-pill" title="All teachings are grounded in canonical sources.">
+        <span class="pill-dot"></span>
+        <span class="pill-text"><strong>Authenticity Guardrail Active:</strong> Verified CWSV Citations Only</span>
+      </div>
+    </div>
+    
+    <div class="header-right">
+      <button class="btn btn-secondary btn-sm" id="btnOpenGuardrailModal">
+        <span>🛡️</span> Quote Authenticity Checker
+      </button>
+      <button class="btn btn-outline btn-sm" id="btnOpenApiKeyModal">
+        <span>⚡</span> Gemini AI Key
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Layout -->
+  <main class="studio-container">
+    
+    <!-- LEFT PANEL: Configuration & Storyboarding Controls -->
+    <section class="control-panel">
+      
+      <!-- STEP 1: Select Verified Teaching -->
+      <div class="card panel-section">
+        <div class="section-header">
+          <span class="step-num">1</span>
+          <div>
+            <h2 class="section-title">Select Verified Teaching or Incident</h2>
+            <p class="section-subtitle">Guaranteed authentic source citations from The Complete Works (CWSV)</p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="teachingSelect">Choose Canonically Verified Teaching:</label>
+          <select id="teachingSelect" class="form-control custom-select">
+            <!-- Populated dynamically via JS -->
+          </select>
+        </div>
+
+        <!-- Verified Citation Showcase Box -->
+        <div class="citation-badge-box" id="citationBox">
+          <div class="citation-status-tag">
+            <span class="badge-icon">✅</span>
+            <span class="badge-text" id="citationBadge">VERIFIED CANONICAL TEXT</span>
+          </div>
+          <p class="citation-quote-preview" id="citationQuotePreview">"Loading authentic teaching..."</p>
+          <div class="citation-meta">
+            <span class="meta-item" id="citationSource"><strong>Source:</strong> Complete Works of Swami Vivekananda</span>
+            <span class="meta-tag" id="citationTheme">Courage</span>
+          </div>
+        </div>
+
+        <!-- Custom Quote Toggle -->
+        <div class="custom-quote-toggle-wrap">
+          <button type="button" class="btn-text-link" id="btnToggleCustomQuote">
+            ✍️ Or verify and use your own teaching / quote...
+          </button>
+          
+          <div class="custom-quote-fields" id="customQuoteFields" style="display: none;">
+            <div class="form-group">
+              <label for="customQuoteInput">Your Quotation or Incident:</label>
+              <textarea id="customQuoteInput" class="form-control" rows="2" placeholder="e.g. Arise, awake, and stop not till the goal is reached."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="customSourceInput">Canonical Source Citation (Mandatory for Guardrail):</label>
+              <input type="text" id="customSourceInput" class="form-control" placeholder="e.g. CWSV Vol. 3, Lectures from Colombo to Almora">
+            </div>
+            <button type="button" class="btn btn-sm btn-secondary" id="btnVerifyCustomQuote">
+              🔍 Run Guardrail Verification Check
+            </button>
+            <div id="customVerificationFeedback" class="verification-feedback"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: Modern Dilemma / Situation -->
+      <div class="card panel-section">
+        <div class="section-header">
+          <span class="step-num">2</span>
+          <div>
+            <h2 class="section-title">Modern Youth Dilemma</h2>
+            <p class="section-subtitle">The relatable everyday situation connecting today's youth to the teaching</p>
+          </div>
+        </div>
+
+        <div class="presets-row">
+          <span class="presets-label">Quick Scenarios:</span>
+          <button type="button" class="preset-chip active" data-preset="stage_fright">🎤 Stage Fright / Speaking Up</button>
+          <button type="button" class="preset-chip" data-preset="procrastination">📱 20 Tabs & Brain Fog</button>
+          <button type="button" class="preset-chip" data-preset="impostor">📉 Impostor Syndrome / Failure</button>
+          <button type="button" class="preset-chip" data-preset="victim_mindset">🛑 Blaming Luck & Conditions</button>
+          <button type="button" class="preset-chip" data-preset="burnout">🏃 Burnout & Physical Exhaustion</button>
+        </div>
+
+        <div class="form-group">
+          <label for="modernSituationInput">Modern Story Situation:</label>
+          <textarea id="modernSituationInput" class="form-control" rows="2" placeholder="Describe the modern friction point (e.g. student standing in front of classroom terrified of presenting...)"></textarea>
+        </div>
+      </div>
+
+      <!-- STEP 3: Duration, Language & Voice Settings -->
+      <div class="card panel-section">
+        <div class="section-header">
+          <span class="step-num">3</span>
+          <div>
+            <h2 class="section-title">Format, Language & Reel Style</h2>
+            <p class="section-subtitle">Tailor the pacing, regional adaptation, and energy</p>
+          </div>
+        </div>
+
+        <div class="grid-2-col">
+          <div class="form-group">
+            <label for="durationSelect">Target Reel Duration:</label>
+            <select id="durationSelect" class="form-control">
+              <option value="30">30 Seconds (Fast Hook & Punch)</option>
+              <option value="45" selected>45 Seconds (Recommended Standard)</option>
+              <option value="60">60 Seconds (Deep Story & Incident)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="languageSelect">Indian Regional Language:</label>
+            <select id="languageSelect" class="form-control">
+              <option value="en">English</option>
+              <option value="hi">Hindi (हिन्दी)</option>
+              <option value="bn">Bengali (বাংলা - Vivekananda's Mother Tongue)</option>
+              <option value="ta">Tamil (தமிழ்)</option>
+              <option value="te">Telugu (తెలుగు)</option>
+              <option value="mr">Marathi (मराठी)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2-col">
+          <div class="form-group">
+            <label for="toneSelect">Story Tone & Energy:</label>
+            <select id="toneSelect" class="form-control">
+              <option value="Energetic & Motivational">⚡ Energetic & Motivational</option>
+              <option value="Empathetic Storyteller">🤝 Empathetic Storyteller</option>
+              <option value="Cinematic & Deep">🎬 Cinematic & Deep</option>
+              <option value="Direct & Action-First">🎯 Direct & Action-First</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="personaSelect">Target Youth Persona:</label>
+            <select id="personaSelect" class="form-control">
+              <option value="College Student / Aspirant">🎓 College Student / Aspirant</option>
+              <option value="Young Tech Professional / Coder">💻 Tech Professional / Coder</option>
+              <option value="Young Athlete / Fitness Youth">🏋️ Athlete / Fitness Youth</option>
+              <option value="Content Creator / Artist">🎨 Content Creator / Artist</option>
+              <option value="General Youth">🌟 General Youth</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- GENERATE BUTTON -->
+        <button type="button" class="btn btn-primary btn-block btn-lg" id="btnGenerateReel">
+          <span class="btn-icon">⚡</span> Generate 30-60s Reel Script
+        </button>
+      </div>
+    </section>
+
+    <!-- RIGHT PANEL: Interactive 9:16 Mobile Reel Simulator & Production Suite -->
+    <section class="preview-panel">
+      
+      <!-- Top Action Bar for Creator Export -->
+      <div class="export-toolbar">
+        <div class="toolbar-title">
+          <span class="status-indicator"></span>
+          <span id="reelTitleDisplay">30-60s Reel Production Suite</span>
+        </div>
+        <div class="toolbar-actions">
+          <button class="btn btn-sm btn-outline" id="btnOpenTeleprompter" title="Open full screen teleprompter">
+            📱 Teleprompter
+          </button>
+          <button class="btn btn-sm btn-outline" id="btnDownloadSrt" title="Download .SRT subtitles for CapCut / Premiere">
+            📥 Export .SRT
+          </button>
+          <button class="btn btn-sm btn-outline" id="btnDownloadMarkdown" title="Download Markdown production script">
+            📄 Director's Script
+          </button>
+          <button class="btn btn-sm btn-outline" id="btnCopyImagePrompts" title="Copy 9:16 AI image prompts">
+            🎨 Copy Prompts
+          </button>
+        </div>
+      </div>
+
+      <div class="studio-workarea">
+        
+        <!-- 9:16 MOBILE PHONE SIMULATOR -->
+        <div class="phone-mockup-wrapper">
+          <div class="phone-frame">
+            <div class="phone-speaker"></div>
+            <div class="phone-camera-lens"></div>
+
+            <!-- Screen Container -->
+            <div class="phone-screen" id="phoneScreen">
+              
+              <!-- Phone Status Header -->
+              <div class="screen-status-bar">
+                <span class="phone-time" id="mockPhoneClock">9:41</span>
+                <div class="status-icons">
+                  <span>5G</span>
+                  <span>📶</span>
+                  <span>🔋</span>
+                </div>
+              </div>
+
+              <!-- Visual Canvas Layer (Dynamic Background / Visual representation) -->
+              <div class="screen-visual-canvas" id="screenVisualCanvas">
+                <div class="visual-gradient-overlay"></div>
+                
+                <!-- Dynamic Illustration Container -->
+                <div class="canvas-art-container" id="canvasArt">
+                  <div class="scene-illustration-icon" id="sceneIllustrationIcon">⚡</div>
+                  <div class="scene-visual-cue" id="sceneVisualCue">Close-up: Nervous student before presentation</div>
+                </div>
+
+                <!-- Top Watermark & Source Citation Banner -->
+                <div class="reel-source-banner" id="screenSourceBanner">
+                  <span class="banner-badge">VERIFIED</span>
+                  <span class="banner-source-text" id="screenSourceText">CWSV Vol. 1, p. 338</span>
+                </div>
+
+                <!-- Live Kinetic Subtitle & On-Screen Text -->
+                <div class="kinetic-caption-container" id="kineticCaptionBox">
+                  <div class="caption-sticker" id="screenSticker">WAIT! 🛑</div>
+                  <div class="kinetic-caption-text" id="screenSubtitle">
+                    "Ever felt an urge to run away when life throws you into the deep end?"
+                  </div>
+                </div>
+
+                <!-- Micro-Action Highlight Pill (Scenes 4-5) -->
+                <div class="reel-microaction-pill" id="screenMicroActionPill" style="display: none;">
+                  <span class="pill-bolt">⚡ 60-SEC ACTION</span>
+                  <span class="pill-content" id="screenMicroActionText">Take the first step</span>
+                </div>
+
+                <!-- Reel Social Overlay Icons (Right Side) -->
+                <div class="reel-social-sidebar">
+                  <div class="social-icon-btn"><span class="icon">❤️</span><span class="count">24.8K</span></div>
+                  <div class="social-icon-btn"><span class="icon">💬</span><span class="count">412</span></div>
+                  <div class="social-icon-btn"><span class="icon">↗️</span><span class="count">Share</span></div>
+                  <div class="social-icon-btn"><span class="icon">📌</span><span class="count">Save</span></div>
+                  <div class="audio-disc-spin" id="audioDisc">
+                    <span class="disc-note">🎵</span>
+                  </div>
+                </div>
+
+                <!-- Creator Handle / Bottom Audio Tag -->
+                <div class="reel-bottom-info">
+                  <div class="creator-tag">@vivek.reels • Original Sound</div>
+                  <div class="reel-sound-track" id="reelSoundTrack">🎵 Inspiring Ambient Strings</div>
+                </div>
+
+              </div>
+
+              <!-- Player Controls Strip -->
+              <div class="phone-player-controls">
+                
+                <!-- Timeline Progress Bar -->
+                <div class="timeline-bar-wrapper">
+                  <input type="range" id="timelineScrubber" min="0" max="45" step="0.1" value="0" class="timeline-slider">
+                  <div class="scene-markers" id="sceneMarkersContainer">
+                    <!-- Segment tick marks rendered here -->
+                  </div>
+                </div>
+
+                <div class="player-buttons-row">
+                  <button type="button" class="btn-play-toggle" id="btnPlayPause" title="Play / Pause Reel">
+                    <span id="playIcon">▶</span>
+                  </button>
+
+                  <div class="time-readout">
+                    <span id="timeCurrent">00:00</span> / <span id="timeTotal">00:45</span>
+                  </div>
+
+                  <div class="audio-controls">
+                    <button type="button" class="btn-audio-toggle active" id="btnToggleSpeech" title="Toggle AI / Browser Voiceover">
+                      <span>🗣️ Voice: ON</span>
+                    </button>
+                    <button type="button" class="btn-audio-toggle active" id="btnToggleBgm" title="Toggle Background Music">
+                      <span>🎵 BGM</span>
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BEAT-BY-BEAT SCENE BREAKDOWN (RIGHT OF PHONE) -->
+        <div class="scene-cards-container">
+          <div class="breakdown-header">
+            <h3>Beat-by-Beat Production Script</h3>
+            <span class="timing-badge" id="timingBadge">5 Scenes • 45 Seconds</span>
+          </div>
+
+          <div class="scenes-list" id="scenesList">
+            <!-- Populated dynamically via JS -->
+            <div class="loading-scenes">Loading production scenes...</div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- MODAL: Quote Authenticity Guardrail Checker -->
+  <div class="modal-backdrop" id="guardrailModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <span class="modal-icon">🛡️</span>
+          <h3>Swami Vivekananda Quote & Incident Authenticity Checker</h3>
+        </div>
+        <button type="button" class="btn-close-modal" id="btnCloseGuardrailModal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc">
+          Paste any quote, meme text, or social media caption to verify whether it exists in 
+          <strong>The Complete Works of Swami Vivekananda (CWSV)</strong> or is a known internet misattribution.
+        </p>
+
+        <div class="form-group">
+          <label for="checkerInput">Test a Quotation:</label>
+          <textarea id="checkerInput" class="form-control" rows="3" placeholder="e.g., Take risks in your life. If you win, you can lead! If you lose, you can guide!"></textarea>
+        </div>
+
+        <button type="button" class="btn btn-primary" id="btnRunChecker">
+          Verify Against Canonical CWSV Corpus
+        </button>
+
+        <div class="guardrail-results" id="checkerResults" style="display: none;">
+          <div class="result-header" id="checkerResultHeader"></div>
+          <div class="result-details" id="checkerResultDetails"></div>
+        </div>
+
+        <div class="famous-false-quotes">
+          <h4>Common Fake / Misattributed Social Media Quotes to Avoid:</h4>
+          <ul class="fake-quotes-list">
+            <li>
+              <strong>"Take risks in your life. If you win you can lead..."</strong>
+              <span>❌ Not in CWSV. Modern corporate meme falsely credited to Vivekananda.</span>
+            </li>
+            <li>
+              <strong>"Talk to yourself once a day, otherwise you may miss meeting an excellent person..."</strong>
+              <span>⚠️ Popular internet paraphrase; lacks verbatim locus in the 9-volume Complete Works.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Gemini API Key Setup -->
+  <div class="modal-backdrop" id="apiKeyModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <span class="modal-icon">⚡</span>
+          <h3>Optional: Google Gemini AI Integration</h3>
+        </div>
+        <button type="button" class="btn-close-modal" id="btnCloseApiKeyModal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc">
+          The Teaching-to-Reel generator includes a <strong>full built-in canonical engine</strong> that works completely offline. 
+          If you'd like to dynamically adapt scripts with real-time Gemini LLM calls, enter your Gemini API key below.
+        </p>
+
+        <div class="form-group">
+          <label for="apiKeyInput">Google Gemini API Key:</label>
+          <input type="password" id="apiKeyInput" class="form-control" placeholder="AIzaSy...">
+          <small class="helper-text">Key is saved only in your local browser session and used directly for script generation.</small>
+        </div>
+
+        <div class="modal-footer-row">
+          <button type="button" class="btn btn-outline" id="btnClearApiKey">Clear Key</button>
+          <button type="button" class="btn btn-primary" id="btnSaveApiKey">Save & Enable Gemini</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Teleprompter Full Screen Mode -->
+  <div class="teleprompter-overlay" id="teleprompterModal" style="display: none;">
+    <div class="teleprompter-toolbar">
+      <div class="prompter-title">
+        <span>📱 Mobile Teleprompter Mode</span>
+        <span class="prompter-wpm" id="prompterWpmDisplay">Speed: Normal (130 WPM)</span>
+      </div>
+      <div class="prompter-controls">
+        <button type="button" class="btn btn-sm btn-outline" id="btnPrompterToggleScroll">▶ Start Scroll</button>
+        <button type="button" class="btn btn-sm btn-outline" id="btnPrompterSlower">Slower (-)</button>
+        <button type="button" class="btn btn-sm btn-outline" id="btnPrompterFaster">Faster (+)</button>
+        <button type="button" class="btn btn-sm btn-outline" id="btnPrompterFontSize">Font Size (A/a)</button>
+        <button type="button" class="btn btn-sm btn-outline" id="btnPrompterMirror">🪞 Mirror (Glass)</button>
+        <button type="button" class="btn btn-sm btn-secondary" id="btnCloseTeleprompter">✕ Exit</button>
+      </div>
+    </div>
+
+    <!-- Scrolling Text Container -->
+    <div class="teleprompter-viewport" id="teleprompterViewport">
+      <div class="prompter-reading-line"></div>
+      <div class="teleprompter-content" id="teleprompterContent">
+        <!-- Lines rendered here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio Synth & Assets Script -->
+  <script src="js/audio_synth.js"></script>
+  <script src="js/teleprompter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2092 @@
+{
+  "teacher": "Swami Vivekananda",
+  "dataset_version": "2.0",
+  "record_count": 160,
+  "purpose": "RAG dataset for generating educational and motivational short-form reels based on Swami Vivekananda's teachings.",
+  "usage_rule": "Use the teaching and lesson fields to generate original explanations, stories and modern examples. Do not automatically display the quote verbatim.",
+  "records": [
+    {
+      "id": "sv001",
+      "theme": "goal",
+      "teaching": "Remain committed to your goal and continue moving toward it.",
+      "quote": "Arise, awake, and stop not till the goal is reached.",
+      "lesson": "Persistence turns intention into achievement.",
+      "reel_hook": "What if quitting today means you were only one step away?",
+      "keywords": [
+        "goal",
+        "persistence",
+        "determination",
+        "success"
+      ]
+    },
+    {
+      "id": "sv002",
+      "theme": "self-belief",
+      "teaching": "Recognize the strength and potential within yourself.",
+      "quote": "All power is within you.",
+      "lesson": "Do not underestimate your capacity for growth.",
+      "reel_hook": "You may be stronger than the version of yourself you currently believe in.",
+      "keywords": [
+        "confidence",
+        "self-belief",
+        "potential"
+      ]
+    },
+    {
+      "id": "sv003",
+      "theme": "fearlessness",
+      "teaching": "Do not allow fear to prevent meaningful action.",
+      "quote": "Why should one fear?",
+      "lesson": "Courage means acting even when uncertainty remains.",
+      "reel_hook": "Fear doesn't need to disappear before you take the first step.",
+      "keywords": [
+        "fear",
+        "courage",
+        "action"
+      ]
+    },
+    {
+      "id": "sv004",
+      "theme": "strength",
+      "teaching": "Strength is essential for personal and spiritual development.",
+      "quote": "Strength is life, weakness is death.",
+      "lesson": "Cultivate physical, mental and moral strength.",
+      "reel_hook": "Not every battle requires aggression; some require inner strength.",
+      "keywords": [
+        "strength",
+        "courage",
+        "character"
+      ]
+    },
+    {
+      "id": "sv005",
+      "theme": "character",
+      "teaching": "Character should be developed through thoughts, actions and discipline.",
+      "quote": null,
+      "lesson": "Who you become matters more than what you temporarily achieve.",
+      "reel_hook": "Your habits are quietly building the person you will become.",
+      "keywords": [
+        "character",
+        "habits",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv006",
+      "theme": "education",
+      "teaching": "Education should develop character, strength and independent thinking.",
+      "quote": null,
+      "lesson": "Education is more than memorizing information.",
+      "reel_hook": "If education only teaches you what to remember, what teaches you how to think?",
+      "keywords": [
+        "education",
+        "students",
+        "learning"
+      ]
+    },
+    {
+      "id": "sv007",
+      "theme": "concentration",
+      "teaching": "Concentration allows mental energy to be directed toward a chosen objective.",
+      "quote": null,
+      "lesson": "Focused attention makes learning and work more effective.",
+      "reel_hook": "Three distracted hours can lose to one focused hour.",
+      "keywords": [
+        "focus",
+        "concentration",
+        "study"
+      ]
+    },
+    {
+      "id": "sv008",
+      "theme": "mind",
+      "teaching": "The mind must be trained rather than allowed to control every action.",
+      "quote": null,
+      "lesson": "Mental discipline is a foundation of self-mastery.",
+      "reel_hook": "If you don't train your mind, your distractions will train it for you.",
+      "keywords": [
+        "mind",
+        "discipline",
+        "self-control"
+      ]
+    },
+    {
+      "id": "sv009",
+      "theme": "thoughts",
+      "teaching": "Repeated thoughts influence character and behavior.",
+      "quote": "We are what our thoughts have made us.",
+      "lesson": "Pay attention to the thoughts you repeatedly entertain.",
+      "reel_hook": "The thoughts you repeat today may become the personality you live with tomorrow.",
+      "keywords": [
+        "thoughts",
+        "mindset",
+        "self-talk"
+      ]
+    },
+    {
+      "id": "sv010",
+      "theme": "action",
+      "teaching": "Ideas become meaningful when translated into action.",
+      "quote": null,
+      "lesson": "Execution is necessary for transformation.",
+      "reel_hook": "You don't need another motivational video. You need one action.",
+      "keywords": [
+        "action",
+        "execution",
+        "motivation"
+      ]
+    },
+    {
+      "id": "sv011",
+      "theme": "hard_work",
+      "teaching": "Persistent work develops ability and character.",
+      "quote": null,
+      "lesson": "Consistent effort compounds over time.",
+      "reel_hook": "Talent gets attention; disciplined effort creates results.",
+      "keywords": [
+        "hard-work",
+        "effort",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv012",
+      "theme": "discipline",
+      "teaching": "Discipline helps direct energy toward meaningful objectives.",
+      "quote": null,
+      "lesson": "Freedom without discipline can become distraction.",
+      "reel_hook": "The strongest people aren't always the most motivated; they're often the most disciplined.",
+      "keywords": [
+        "discipline",
+        "routine",
+        "focus"
+      ]
+    },
+    {
+      "id": "sv013",
+      "theme": "perseverance",
+      "teaching": "Continue working through setbacks rather than abandoning your ideal.",
+      "quote": null,
+      "lesson": "Temporary failure does not invalidate a meaningful goal.",
+      "reel_hook": "What if your failure is only a chapter, not the ending?",
+      "keywords": [
+        "perseverance",
+        "failure",
+        "resilience"
+      ]
+    },
+    {
+      "id": "sv014",
+      "theme": "failure",
+      "teaching": "Difficult experiences can become opportunities for growth.",
+      "quote": null,
+      "lesson": "Use setbacks as training rather than as proof of inadequacy.",
+      "reel_hook": "The failure that embarrassed you may eventually become your best teacher.",
+      "keywords": [
+        "failure",
+        "growth",
+        "resilience"
+      ]
+    },
+    {
+      "id": "sv015",
+      "theme": "resilience",
+      "teaching": "Challenges can strengthen the individual when faced with courage.",
+      "quote": "This world is the great gymnasium where we come to make ourselves strong.",
+      "lesson": "Life's difficulties can become training grounds.",
+      "reel_hook": "What if life's problems are the gym where your character is being trained?",
+      "keywords": [
+        "resilience",
+        "challenge",
+        "strength"
+      ]
+    },
+    {
+      "id": "sv016",
+      "theme": "self_control",
+      "teaching": "Mastery over yourself is a deeper victory than controlling others.",
+      "quote": null,
+      "lesson": "Control your reactions, impulses and attention.",
+      "reel_hook": "The hardest person to defeat is the version of yourself that keeps making excuses.",
+      "keywords": [
+        "self-control",
+        "mind",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv017",
+      "theme": "responsibility",
+      "teaching": "Take responsibility for your own development and actions.",
+      "quote": "We are responsible for what we are.",
+      "lesson": "Responsibility gives you power to change.",
+      "reel_hook": "The moment you stop blaming everything else, change becomes possible.",
+      "keywords": [
+        "responsibility",
+        "accountability",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv018",
+      "theme": "self_reliance",
+      "teaching": "Develop your own strength instead of constantly waiting for others to solve your problems.",
+      "quote": null,
+      "lesson": "Build the ability to act independently.",
+      "reel_hook": "Stop waiting for someone to rescue the future you want.",
+      "keywords": [
+        "self-reliance",
+        "independence",
+        "action"
+      ]
+    },
+    {
+      "id": "sv019",
+      "theme": "purpose",
+      "teaching": "A meaningful ideal can give direction to effort.",
+      "quote": null,
+      "lesson": "Purpose helps organize your energy.",
+      "reel_hook": "When you don't know what you're fighting for, every obstacle feels bigger.",
+      "keywords": [
+        "purpose",
+        "ideal",
+        "direction"
+      ]
+    },
+    {
+      "id": "sv020",
+      "theme": "youth",
+      "teaching": "Young people should cultivate courage, energy and character.",
+      "quote": "My faith is in the younger generation.",
+      "lesson": "Youth can become a powerful force for constructive change.",
+      "reel_hook": "Your age isn't your limitation; it can be your greatest advantage.",
+      "keywords": [
+        "youth",
+        "students",
+        "leadership"
+      ]
+    },
+    {
+      "id": "sv021",
+      "theme": "service",
+      "teaching": "Serving others is an important expression of a meaningful life.",
+      "quote": "They alone live who live for others.",
+      "lesson": "Contribution gives achievement a larger purpose.",
+      "reel_hook": "Success feels different when someone else benefits from it too.",
+      "keywords": [
+        "service",
+        "humanity",
+        "purpose"
+      ]
+    },
+    {
+      "id": "sv022",
+      "theme": "compassion",
+      "teaching": "Strength should be accompanied by compassion and helpfulness.",
+      "quote": null,
+      "lesson": "Use your abilities to uplift rather than humiliate others.",
+      "reel_hook": "The strongest person in the room may be the one who helps the weakest.",
+      "keywords": [
+        "compassion",
+        "kindness",
+        "strength"
+      ]
+    },
+    {
+      "id": "sv023",
+      "theme": "humanity",
+      "teaching": "Look beyond superficial differences and recognize human connection.",
+      "quote": null,
+      "lesson": "Human dignity should not depend on social differences.",
+      "reel_hook": "Different backgrounds don't make human needs completely different.",
+      "keywords": [
+        "humanity",
+        "unity",
+        "equality"
+      ]
+    },
+    {
+      "id": "sv024",
+      "theme": "unity",
+      "teaching": "Different forms and perspectives can exist within a deeper unity.",
+      "quote": "The Many and the One are the same Reality.",
+      "lesson": "Visible diversity does not eliminate underlying unity.",
+      "reel_hook": "Many waves, one ocean.",
+      "keywords": [
+        "unity",
+        "Vedanta",
+        "diversity"
+      ]
+    },
+    {
+      "id": "sv025",
+      "theme": "tolerance",
+      "teaching": "Respect different approaches to truth and spirituality.",
+      "quote": "We accept all religions as true.",
+      "lesson": "Respect does not require abandoning your own convictions.",
+      "reel_hook": "Different paths can still teach people how to become better.",
+      "keywords": [
+        "tolerance",
+        "religion",
+        "harmony"
+      ]
+    },
+    {
+      "id": "sv026",
+      "theme": "truth",
+      "teaching": "Truth should be pursued through experience, reason and realization.",
+      "quote": "Religion is realization.",
+      "lesson": "Understanding should become lived experience rather than mere words.",
+      "reel_hook": "Knowing something intellectually isn't the same as living it.",
+      "keywords": [
+        "truth",
+        "realization",
+        "experience"
+      ]
+    },
+    {
+      "id": "sv027",
+      "theme": "reason",
+      "teaching": "Do not accept ideas blindly; examine them through reason and experience.",
+      "quote": null,
+      "lesson": "Questioning can be part of genuine learning.",
+      "reel_hook": "Thinking deeply isn't disrespect. Sometimes it's how understanding begins.",
+      "keywords": [
+        "reason",
+        "critical-thinking",
+        "learning"
+      ]
+    },
+    {
+      "id": "sv028",
+      "theme": "experience",
+      "teaching": "Knowledge ultimately rests on experience.",
+      "quote": "All our knowledge is based upon experience.",
+      "lesson": "Practice turns information into understanding.",
+      "reel_hook": "You can watch a hundred tutorials and still not know how to do the thing.",
+      "keywords": [
+        "experience",
+        "learning",
+        "practice"
+      ]
+    },
+    {
+      "id": "sv029",
+      "theme": "independent_thinking",
+      "teaching": "Develop your own judgment rather than simply following social pressure.",
+      "quote": null,
+      "lesson": "Independent thinking protects you from blind conformity.",
+      "reel_hook": "Everyone is going left. Do you know why you're following them?",
+      "keywords": [
+        "independence",
+        "thinking",
+        "conformity"
+      ]
+    },
+    {
+      "id": "sv030",
+      "theme": "inner_potential",
+      "teaching": "Human beings possess significant potential for development.",
+      "quote": "Each soul is potentially divine.",
+      "lesson": "Personal growth means bringing more of your potential into expression.",
+      "reel_hook": "Your current ability is not necessarily your final ability.",
+      "keywords": [
+        "potential",
+        "growth",
+        "self-belief"
+      ]
+    },
+    {
+      "id": "sv031",
+      "theme": "non_attachment",
+      "teaching": "Work sincerely without becoming completely dependent on the outcome.",
+      "quote": "To work you have the right, but not to the fruits thereof.",
+      "lesson": "Focus on your effort while accepting uncertainty about results.",
+      "reel_hook": "You control the preparation. You don't completely control the result.",
+      "keywords": [
+        "detachment",
+        "work",
+        "results"
+      ]
+    },
+    {
+      "id": "sv032",
+      "theme": "karma",
+      "teaching": "Actions create consequences and shape future experience.",
+      "quote": null,
+      "lesson": "Every action contributes to a chain of cause and effect.",
+      "reel_hook": "Small choices become patterns. Patterns become character.",
+      "keywords": [
+        "karma",
+        "action",
+        "consequence"
+      ]
+    },
+    {
+      "id": "sv033",
+      "theme": "unselfishness",
+      "teaching": "Unselfish action is a path toward freedom and character development.",
+      "quote": null,
+      "lesson": "Acting beyond narrow self-interest can transform the individual.",
+      "reel_hook": "What changes when you stop asking, 'What's in it for me?'",
+      "keywords": [
+        "selflessness",
+        "service",
+        "karma"
+      ]
+    },
+    {
+      "id": "sv034",
+      "theme": "work_without_reward",
+      "teaching": "The highest work is not driven entirely by money, fame or recognition.",
+      "quote": null,
+      "lesson": "Intrinsic purpose can create deeper motivation.",
+      "reel_hook": "Would you still do it if nobody applauded?",
+      "keywords": [
+        "motivation",
+        "work",
+        "purpose"
+      ]
+    },
+    {
+      "id": "sv035",
+      "theme": "duty",
+      "teaching": "Duty should be understood according to one's circumstances and responsibilities.",
+      "quote": null,
+      "lesson": "Different people can have different responsibilities without one being inherently inferior.",
+      "reel_hook": "Your path doesn't have to look like someone else's to be meaningful.",
+      "keywords": [
+        "duty",
+        "responsibility",
+        "purpose"
+      ]
+    },
+    {
+      "id": "sv036",
+      "theme": "equality_of_work",
+      "teaching": "Different forms of honest work can contribute toward personal development.",
+      "quote": null,
+      "lesson": "Do your own work sincerely instead of constantly comparing its status.",
+      "reel_hook": "A job's social status doesn't automatically determine its dignity.",
+      "keywords": [
+        "work",
+        "dignity",
+        "comparison"
+      ]
+    },
+    {
+      "id": "sv037",
+      "theme": "work_as_training",
+      "teaching": "Work can be used as a means of developing character.",
+      "quote": null,
+      "lesson": "Your work can train your mind even when the immediate reward is small.",
+      "reel_hook": "Your job isn't only producing income; it is also producing a version of you.",
+      "keywords": [
+        "work",
+        "character",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv038",
+      "theme": "freedom",
+      "teaching": "Human activity can be understood as a movement toward freedom.",
+      "quote": null,
+      "lesson": "People naturally seek greater freedom from limitations.",
+      "reel_hook": "Behind many ambitions is one simple desire: freedom.",
+      "keywords": [
+        "freedom",
+        "purpose",
+        "self-development"
+      ]
+    },
+    {
+      "id": "sv039",
+      "theme": "attachment",
+      "teaching": "Excessive attachment can create fear and dependence.",
+      "quote": null,
+      "lesson": "Inner freedom grows when you are less controlled by possessions and outcomes.",
+      "reel_hook": "The more terrified you are of losing something, the more it may already control you.",
+      "keywords": [
+        "attachment",
+        "freedom",
+        "fear"
+      ]
+    },
+    {
+      "id": "sv040",
+      "theme": "equanimity",
+      "teaching": "Meet changing circumstances with steadiness rather than constant emotional reaction.",
+      "quote": "Neither seek nor avoid, take what comes.",
+      "lesson": "Respond thoughtfully instead of being controlled by circumstances.",
+      "reel_hook": "Peace doesn't mean life stops changing. It means you stop being shattered by every change.",
+      "keywords": [
+        "equanimity",
+        "calm",
+        "resilience"
+      ]
+    },
+    {
+      "id": "sv041",
+      "theme": "raja_yoga",
+      "teaching": "Mental and ethical discipline form the foundation of yogic practice.",
+      "quote": null,
+      "lesson": "Inner development requires both moral conduct and mental training.",
+      "reel_hook": "You can't build concentration while ignoring the habits that constantly disturb your mind.",
+      "keywords": [
+        "yoga",
+        "discipline",
+        "mind"
+      ]
+    },
+    {
+      "id": "sv042",
+      "theme": "truthfulness",
+      "teaching": "Truthfulness is a foundational discipline for mental and spiritual development.",
+      "quote": null,
+      "lesson": "Integrity creates internal consistency.",
+      "reel_hook": "Every lie creates a second problem: remembering the first one.",
+      "keywords": [
+        "truth",
+        "integrity",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv043",
+      "theme": "non_harming",
+      "teaching": "Avoid harming others through thought, word or action.",
+      "quote": null,
+      "lesson": "Strength should not be confused with cruelty.",
+      "reel_hook": "Being powerful doesn't give you permission to be careless with people.",
+      "keywords": [
+        "nonviolence",
+        "compassion",
+        "ethics"
+      ]
+    },
+    {
+      "id": "sv044",
+      "theme": "contentment",
+      "teaching": "Contentment is part of disciplined inner life.",
+      "quote": null,
+      "lesson": "Constant dissatisfaction can make achievement feel permanently insufficient.",
+      "reel_hook": "How much is enough if your mind is trained to always want more?",
+      "keywords": [
+        "contentment",
+        "desire",
+        "peace"
+      ]
+    },
+    {
+      "id": "sv045",
+      "theme": "self_study",
+      "teaching": "Study and reflection can help a person understand themselves more deeply.",
+      "quote": null,
+      "lesson": "Self-knowledge requires deliberate reflection.",
+      "reel_hook": "You know your favorite creators better than you know yourself.",
+      "keywords": [
+        "self-awareness",
+        "reflection",
+        "learning"
+      ]
+    },
+    {
+      "id": "sv046",
+      "theme": "meditation",
+      "teaching": "Meditation trains the mind toward greater concentration and steadiness.",
+      "quote": null,
+      "lesson": "A restless mind can be gradually trained.",
+      "reel_hook": "Meditation isn't about having no thoughts; it's about learning not to be controlled by them.",
+      "keywords": [
+        "meditation",
+        "mind",
+        "focus"
+      ]
+    },
+    {
+      "id": "sv047",
+      "theme": "sense_control",
+      "teaching": "Mental discipline includes learning to regulate attention toward external stimuli.",
+      "quote": null,
+      "lesson": "Not every stimulus deserves your attention.",
+      "reel_hook": "Your notifications don't deserve automatic access to your mind.",
+      "keywords": [
+        "attention",
+        "self-control",
+        "digital-distraction"
+      ]
+    },
+    {
+      "id": "sv048",
+      "theme": "mental_training",
+      "teaching": "The mind can be gradually trained through consistent practice.",
+      "quote": null,
+      "lesson": "Mental ability is developed through practice.",
+      "reel_hook": "Your mind isn't fixed. It is trainable.",
+      "keywords": [
+        "mind",
+        "practice",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv049",
+      "theme": "concentration_training",
+      "teaching": "Concentration becomes stronger through deliberate practice.",
+      "quote": null,
+      "lesson": "Focus is a skill rather than merely a personality trait.",
+      "reel_hook": "You aren't necessarily bad at focusing; you may simply never have trained it.",
+      "keywords": [
+        "focus",
+        "concentration",
+        "practice"
+      ]
+    },
+    {
+      "id": "sv050",
+      "theme": "mental_freedom",
+      "teaching": "Freedom includes freedom from uncontrolled thoughts and impulses.",
+      "quote": null,
+      "lesson": "Self-mastery creates inner independence.",
+      "reel_hook": "Freedom isn't doing whatever you want; sometimes it's not being forced by every impulse.",
+      "keywords": [
+        "freedom",
+        "mind",
+        "self-control"
+      ]
+    },
+    {
+      "id": "sv051",
+      "theme": "spirituality",
+      "teaching": "Spirituality should involve realization rather than merely repeating beliefs.",
+      "quote": "Religion is realization.",
+      "lesson": "Practice and experience matter.",
+      "reel_hook": "Reading about swimming doesn't make you a swimmer.",
+      "keywords": [
+        "spirituality",
+        "realization",
+        "experience"
+      ]
+    },
+    {
+      "id": "sv052",
+      "theme": "inner_divinity",
+      "teaching": "Human beings possess an inner spiritual potential.",
+      "quote": "Each soul is potentially divine.",
+      "lesson": "Self-development can be understood as expressing deeper potential.",
+      "reel_hook": "What if your biggest limitation is believing your current self is your final self?",
+      "keywords": [
+        "divinity",
+        "potential",
+        "Vedanta"
+      ]
+    },
+    {
+      "id": "sv053",
+      "theme": "self_knowledge",
+      "teaching": "Understanding yourself is central to understanding deeper questions of life.",
+      "quote": null,
+      "lesson": "Self-knowledge changes how you interpret the world.",
+      "reel_hook": "Before trying to understand the whole world, understand the mind observing it.",
+      "keywords": [
+        "self-knowledge",
+        "awareness",
+        "Vedanta"
+      ]
+    },
+    {
+      "id": "sv054",
+      "theme": "oneness",
+      "teaching": "Behind apparent diversity lies a deeper unity.",
+      "quote": "The Many and the One are the same Reality.",
+      "lesson": "Different forms can be understood as expressions of a deeper unity.",
+      "reel_hook": "Different waves don't stop being part of the same ocean.",
+      "keywords": [
+        "oneness",
+        "unity",
+        "Vedanta"
+      ]
+    },
+    {
+      "id": "sv055",
+      "theme": "soul",
+      "teaching": "Human identity should not be reduced entirely to temporary physical circumstances.",
+      "quote": null,
+      "lesson": "Explore identity beyond possessions, status and appearance.",
+      "reel_hook": "If you lost your job, followers and possessions tomorrow, who would you still be?",
+      "keywords": [
+        "soul",
+        "identity",
+        "self"
+      ]
+    },
+    {
+      "id": "sv056",
+      "theme": "inner_strength",
+      "teaching": "Spiritual awareness can become a source of courage and strength.",
+      "quote": null,
+      "lesson": "Inner conviction can reduce dependence on external approval.",
+      "reel_hook": "The strongest approval you can receive is the one you no longer desperately need.",
+      "keywords": [
+        "inner-strength",
+        "confidence",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "sv057",
+      "theme": "fear_and_spirituality",
+      "teaching": "Fear decreases when a person understands a deeper sense of self.",
+      "quote": null,
+      "lesson": "Inner conviction can produce fearlessness.",
+      "reel_hook": "What would you do differently if fear stopped controlling your choices?",
+      "keywords": [
+        "fear",
+        "spirituality",
+        "courage"
+      ]
+    },
+    {
+      "id": "sv058",
+      "theme": "self_realization",
+      "teaching": "Human development can culminate in deeper realization of one's nature.",
+      "quote": null,
+      "lesson": "Growth is not only external achievement.",
+      "reel_hook": "There is a kind of success that cannot be measured on a resume.",
+      "keywords": [
+        "self-realization",
+        "growth",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "sv059",
+      "theme": "inner_peace",
+      "teaching": "A disciplined and less attached mind can become more peaceful.",
+      "quote": null,
+      "lesson": "Peace is developed internally rather than guaranteed by circumstances.",
+      "reel_hook": "Changing your surroundings may help, but changing your relationship with your mind goes deeper.",
+      "keywords": [
+        "peace",
+        "mind",
+        "detachment"
+      ]
+    },
+    {
+      "id": "sv060",
+      "theme": "spiritual_practice",
+      "teaching": "Spiritual principles become meaningful when practiced consistently.",
+      "quote": null,
+      "lesson": "Practice transforms philosophy into lived experience.",
+      "reel_hook": "A principle you never practice is only an idea.",
+      "keywords": [
+        "practice",
+        "spirituality",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv061",
+      "theme": "leadership",
+      "teaching": "Leadership should be grounded in courage, character and service.",
+      "quote": null,
+      "lesson": "Influence should be used for constructive purposes.",
+      "reel_hook": "A leader isn't the person with the loudest voice; it's the person people trust when things get difficult.",
+      "keywords": [
+        "leadership",
+        "character",
+        "service"
+      ]
+    },
+    {
+      "id": "sv062",
+      "theme": "courageous_leadership",
+      "teaching": "Meaningful change requires people willing to act courageously.",
+      "quote": "What the world wants today is twenty men and women who can dare.",
+      "lesson": "Courageous people can inspire collective action.",
+      "reel_hook": "Every movement starts with someone willing to stand first.",
+      "keywords": [
+        "leadership",
+        "courage",
+        "change"
+      ]
+    },
+    {
+      "id": "sv063",
+      "theme": "service_leadership",
+      "teaching": "Leadership becomes meaningful when it benefits others.",
+      "quote": null,
+      "lesson": "Leadership is responsibility, not merely status.",
+      "reel_hook": "If becoming a leader only makes you more important, you may have misunderstood leadership.",
+      "keywords": [
+        "leadership",
+        "service",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "sv064",
+      "theme": "character_leadership",
+      "teaching": "Character determines the quality of influence a person has.",
+      "quote": null,
+      "lesson": "Influence without character can become dangerous.",
+      "reel_hook": "Skills can get you noticed. Character determines whether people trust you.",
+      "keywords": [
+        "character",
+        "leadership",
+        "trust"
+      ]
+    },
+    {
+      "id": "sv065",
+      "theme": "social_change",
+      "teaching": "Social improvement requires strength, education and service.",
+      "quote": null,
+      "lesson": "Change begins with developing capable individuals.",
+      "reel_hook": "You can't build a stronger society without building stronger people.",
+      "keywords": [
+        "social-change",
+        "education",
+        "service"
+      ]
+    },
+    {
+      "id": "sv066",
+      "theme": "nation_building",
+      "teaching": "A strong society requires educated, courageous and responsible individuals.",
+      "quote": null,
+      "lesson": "Nation-building begins with character-building.",
+      "reel_hook": "A country's future is being built in today's classrooms and homes.",
+      "keywords": [
+        "nation",
+        "youth",
+        "education"
+      ]
+    },
+    {
+      "id": "sv067",
+      "theme": "education_for_society",
+      "teaching": "Education should empower people to become capable and independent.",
+      "quote": null,
+      "lesson": "Education should produce confidence and competence.",
+      "reel_hook": "The best education doesn't make you dependent on answers; it makes you capable of finding them.",
+      "keywords": [
+        "education",
+        "empowerment",
+        "students"
+      ]
+    },
+    {
+      "id": "sv068",
+      "theme": "empowerment",
+      "teaching": "Help people develop their own strength instead of creating permanent dependence.",
+      "quote": null,
+      "lesson": "The best help eventually enables independence.",
+      "reel_hook": "Don't just solve someone's problem. Help them become capable of solving the next one.",
+      "keywords": [
+        "empowerment",
+        "service",
+        "independence"
+      ]
+    },
+    {
+      "id": "sv069",
+      "theme": "social_service",
+      "teaching": "Spiritual ideals should be expressed through practical service.",
+      "quote": "Serve man as God.",
+      "lesson": "Helping people can become a concrete expression of spiritual values.",
+      "reel_hook": "Sometimes spirituality looks less like talking and more like helping.",
+      "keywords": [
+        "service",
+        "humanity",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "sv070",
+      "theme": "human_dignity",
+      "teaching": "Every person deserves to be treated with dignity.",
+      "quote": null,
+      "lesson": "Respect should not depend entirely on status or wealth.",
+      "reel_hook": "How you treat someone who can't benefit you says a lot about you.",
+      "keywords": [
+        "dignity",
+        "humanity",
+        "respect"
+      ]
+    },
+    {
+      "id": "sv071",
+      "theme": "comparison",
+      "teaching": "Different people have different duties, capacities and paths.",
+      "quote": null,
+      "lesson": "Constant comparison can distract you from your own development.",
+      "reel_hook": "Someone else's timeline is not evidence that you're behind.",
+      "keywords": [
+        "comparison",
+        "individuality",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv072",
+      "theme": "individuality",
+      "teaching": "Develop according to your own nature while cultivating higher qualities.",
+      "quote": null,
+      "lesson": "Growth does not require becoming an imitation of another person.",
+      "reel_hook": "Your goal isn't to become someone else. It's to develop your best self.",
+      "keywords": [
+        "individuality",
+        "self-development",
+        "identity"
+      ]
+    },
+    {
+      "id": "sv073",
+      "theme": "self_acceptance",
+      "teaching": "Recognize your present condition honestly while working toward development.",
+      "quote": null,
+      "lesson": "Acceptance and improvement can coexist.",
+      "reel_hook": "You can accept where you are without deciding to stay there.",
+      "keywords": [
+        "self-acceptance",
+        "growth",
+        "honesty"
+      ]
+    },
+    {
+      "id": "sv074",
+      "theme": "ambition",
+      "teaching": "Ambition becomes meaningful when directed toward a worthwhile ideal.",
+      "quote": null,
+      "lesson": "Achievement should serve a larger purpose.",
+      "reel_hook": "Getting everything you want won't help if you never asked whether it was worth wanting.",
+      "keywords": [
+        "ambition",
+        "purpose",
+        "success"
+      ]
+    },
+    {
+      "id": "sv075",
+      "theme": "success",
+      "teaching": "Success should be evaluated by growth, character and contribution rather than external recognition alone.",
+      "quote": null,
+      "lesson": "External success is incomplete without inner development.",
+      "reel_hook": "What if your biggest achievement is becoming someone you respect?",
+      "keywords": [
+        "success",
+        "character",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv076",
+      "theme": "fame",
+      "teaching": "Fame and recognition should not become the primary motivation for action.",
+      "quote": null,
+      "lesson": "Do meaningful work even when applause is absent.",
+      "reel_hook": "Would you still do the right thing if nobody knew you did it?",
+      "keywords": [
+        "fame",
+        "recognition",
+        "selflessness"
+      ]
+    },
+    {
+      "id": "sv077",
+      "theme": "wealth",
+      "teaching": "Material success should not become the entire measure of a person's worth.",
+      "quote": null,
+      "lesson": "Possessions are tools, not complete definitions of identity.",
+      "reel_hook": "Having more things doesn't automatically mean becoming more.",
+      "keywords": [
+        "wealth",
+        "materialism",
+        "identity"
+      ]
+    },
+    {
+      "id": "sv078",
+      "theme": "desire",
+      "teaching": "Uncontrolled desire can create dependence and dissatisfaction.",
+      "quote": null,
+      "lesson": "Learn to distinguish meaningful aspiration from compulsive wanting.",
+      "reel_hook": "There is a difference between wanting something and being controlled by wanting it.",
+      "keywords": [
+        "desire",
+        "attachment",
+        "self-control"
+      ]
+    },
+    {
+      "id": "sv079",
+      "theme": "simplicity",
+      "teaching": "Inner freedom can increase when unnecessary attachment is reduced.",
+      "quote": null,
+      "lesson": "Simplicity can create mental space.",
+      "reel_hook": "Sometimes you don't need more. You need less noise.",
+      "keywords": [
+        "simplicity",
+        "freedom",
+        "peace"
+      ]
+    },
+    {
+      "id": "sv080",
+      "theme": "peace",
+      "teaching": "Peace depends partly on how the mind responds to circumstances.",
+      "quote": null,
+      "lesson": "External conditions cannot completely determine inner stability.",
+      "reel_hook": "A peaceful mind can exist even when life isn't perfect.",
+      "keywords": [
+        "peace",
+        "mind",
+        "equanimity"
+      ]
+    },
+    {
+      "id": "sv081",
+      "theme": "focus_on_effort",
+      "teaching": "Direct attention toward the quality of your work rather than obsessing over uncertain outcomes.",
+      "quote": null,
+      "lesson": "Effort is more directly controllable than results.",
+      "reel_hook": "Stop spending all your energy trying to control what you cannot control.",
+      "keywords": [
+        "effort",
+        "results",
+        "focus"
+      ]
+    },
+    {
+      "id": "sv082",
+      "theme": "present_action",
+      "teaching": "Use the present moment as the field for meaningful action.",
+      "quote": null,
+      "lesson": "The future is shaped through present choices.",
+      "reel_hook": "Your future self is being created by what you do today.",
+      "keywords": [
+        "present",
+        "action",
+        "future"
+      ]
+    },
+    {
+      "id": "sv083",
+      "theme": "procrastination",
+      "teaching": "Waiting endlessly for ideal circumstances prevents action.",
+      "quote": null,
+      "lesson": "Begin with the conditions available now.",
+      "reel_hook": "The perfect time has a habit of never arriving.",
+      "keywords": [
+        "procrastination",
+        "action",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv084",
+      "theme": "consistency",
+      "teaching": "Repeated practice gradually builds ability.",
+      "quote": null,
+      "lesson": "Consistency often matters more than occasional intensity.",
+      "reel_hook": "One hour every day can beat ten hours once a month.",
+      "keywords": [
+        "consistency",
+        "practice",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv085",
+      "theme": "practice",
+      "teaching": "Knowledge and mental control require practice.",
+      "quote": null,
+      "lesson": "Understanding becomes stronger through repeated application.",
+      "reel_hook": "You don't become disciplined by reading about discipline.",
+      "keywords": [
+        "practice",
+        "learning",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv086",
+      "theme": "patience",
+      "teaching": "Deep development requires time and sustained effort.",
+      "quote": null,
+      "lesson": "Do not demand instant results from long-term transformation.",
+      "reel_hook": "You're expecting a tree from a seed you planted yesterday.",
+      "keywords": [
+        "patience",
+        "growth",
+        "long-term"
+      ]
+    },
+    {
+      "id": "sv087",
+      "theme": "long_term_growth",
+      "teaching": "Character and spiritual development unfold gradually.",
+      "quote": null,
+      "lesson": "Measure progress over longer periods.",
+      "reel_hook": "A better life is usually built quietly before it becomes visible.",
+      "keywords": [
+        "growth",
+        "patience",
+        "character"
+      ]
+    },
+    {
+      "id": "sv088",
+      "theme": "habit",
+      "teaching": "Repeated actions influence character.",
+      "quote": null,
+      "lesson": "Small repeated choices can become powerful patterns.",
+      "reel_hook": "Your habits are votes for the person you're becoming.",
+      "keywords": [
+        "habits",
+        "character",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv089",
+      "theme": "mental_habits",
+      "teaching": "Repeated thought patterns can strengthen certain ways of responding.",
+      "quote": null,
+      "lesson": "Train constructive mental patterns.",
+      "reel_hook": "Every repeated thought makes the next version of that thought easier.",
+      "keywords": [
+        "thoughts",
+        "habits",
+        "mind"
+      ]
+    },
+    {
+      "id": "sv090",
+      "theme": "self_improvement",
+      "teaching": "Personal development requires active effort rather than passive wishing.",
+      "quote": null,
+      "lesson": "Improvement happens through practice.",
+      "reel_hook": "Wanting to change and training to change are two different things.",
+      "keywords": [
+        "self-improvement",
+        "practice",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv091",
+      "theme": "inner_conflict",
+      "teaching": "Develop harmony between thought, intention and action.",
+      "quote": null,
+      "lesson": "Internal consistency strengthens character.",
+      "reel_hook": "The hardest gap to close is the gap between what you believe and what you do.",
+      "keywords": [
+        "integrity",
+        "character",
+        "discipline"
+      ]
+    },
+    {
+      "id": "sv092",
+      "theme": "integrity",
+      "teaching": "Live according to principles rather than changing values whenever circumstances become inconvenient.",
+      "quote": null,
+      "lesson": "Integrity is consistency under pressure.",
+      "reel_hook": "Character is revealed when doing the right thing becomes expensive.",
+      "keywords": [
+        "integrity",
+        "values",
+        "character"
+      ]
+    },
+    {
+      "id": "sv093",
+      "theme": "truth_in_action",
+      "teaching": "Truth becomes meaningful when reflected in conduct.",
+      "quote": null,
+      "lesson": "Values should appear in behavior.",
+      "reel_hook": "If your values never change your actions, are they really your values?",
+      "keywords": [
+        "truth",
+        "values",
+        "action"
+      ]
+    },
+    {
+      "id": "sv094",
+      "theme": "courageous_truth",
+      "teaching": "Seek and speak truth with courage.",
+      "quote": null,
+      "lesson": "Truth sometimes requires standing against pressure.",
+      "reel_hook": "Sometimes courage isn't fighting. It's saying what everyone is avoiding.",
+      "keywords": [
+        "truth",
+        "courage",
+        "integrity"
+      ]
+    },
+    {
+      "id": "sv095",
+      "theme": "fear_of_opinion",
+      "teaching": "Do not allow constant concern about others' opinions to control your purpose.",
+      "quote": null,
+      "lesson": "External approval can become a form of attachment.",
+      "reel_hook": "How much of your life is actually yours if everyone's opinion controls your decisions?",
+      "keywords": [
+        "approval",
+        "fear",
+        "independence"
+      ]
+    },
+    {
+      "id": "sv096",
+      "theme": "criticism",
+      "teaching": "Use criticism as an opportunity for reflection without allowing it to destroy self-confidence.",
+      "quote": null,
+      "lesson": "Learn from useful criticism while maintaining inner stability.",
+      "reel_hook": "Criticism can be information without becoming your identity.",
+      "keywords": [
+        "criticism",
+        "confidence",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv097",
+      "theme": "praise",
+      "teaching": "Do not become dependent on praise and recognition.",
+      "quote": null,
+      "lesson": "Stable self-worth should not depend entirely on applause.",
+      "reel_hook": "If compliments make you high and criticism destroys you, both control you.",
+      "keywords": [
+        "praise",
+        "approval",
+        "self-worth"
+      ]
+    },
+    {
+      "id": "sv098",
+      "theme": "ego",
+      "teaching": "Excessive ego can create separation and attachment.",
+      "quote": null,
+      "lesson": "Reducing ego can increase openness and service.",
+      "reel_hook": "Sometimes the biggest obstacle isn't the problem. It's the need to prove you're right.",
+      "keywords": [
+        "ego",
+        "humility",
+        "self-awareness"
+      ]
+    },
+    {
+      "id": "sv099",
+      "theme": "humility",
+      "teaching": "Real strength does not require constant demonstration of superiority.",
+      "quote": null,
+      "lesson": "Confidence can coexist with humility.",
+      "reel_hook": "You don't have to make everyone feel small to prove you're strong.",
+      "keywords": [
+        "humility",
+        "strength",
+        "confidence"
+      ]
+    },
+    {
+      "id": "sv100",
+      "theme": "self_awareness",
+      "teaching": "Observe your own motives, reactions and habits honestly.",
+      "quote": null,
+      "lesson": "Self-awareness is necessary for deliberate change.",
+      "reel_hook": "You can't change a pattern you refuse to notice.",
+      "keywords": [
+        "self-awareness",
+        "reflection",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv101",
+      "theme": "study",
+      "teaching": "Study should train concentration and understanding rather than only memory.",
+      "quote": null,
+      "lesson": "Deep learning is more valuable than mechanical memorization.",
+      "reel_hook": "Can you explain what you studied without looking at the notes?",
+      "keywords": [
+        "study",
+        "students",
+        "learning"
+      ]
+    },
+    {
+      "id": "sv102",
+      "theme": "student_discipline",
+      "teaching": "Students should cultivate attention, discipline and character alongside academic knowledge.",
+      "quote": null,
+      "lesson": "Academic success is only one dimension of education.",
+      "reel_hook": "Your marks measure one thing. Your habits are building everything else.",
+      "keywords": [
+        "students",
+        "discipline",
+        "education"
+      ]
+    },
+    {
+      "id": "sv103",
+      "theme": "exam_failure",
+      "teaching": "A poor result should become information for improvement rather than a permanent identity.",
+      "quote": null,
+      "lesson": "Use failure diagnostically.",
+      "reel_hook": "One bad exam doesn't have the authority to decide your future.",
+      "keywords": [
+        "exam",
+        "failure",
+        "students"
+      ]
+    },
+    {
+      "id": "sv104",
+      "theme": "academic_pressure",
+      "teaching": "Do not allow external measures of success to completely define your self-worth.",
+      "quote": null,
+      "lesson": "Performance matters, but identity is larger than performance.",
+      "reel_hook": "A number on a marksheet cannot contain your entire potential.",
+      "keywords": [
+        "exams",
+        "marks",
+        "self-worth"
+      ]
+    },
+    {
+      "id": "sv105",
+      "theme": "learning_from_mistakes",
+      "teaching": "Mistakes can reveal weaknesses that need deliberate practice.",
+      "quote": null,
+      "lesson": "Errors can become feedback.",
+      "reel_hook": "Your mistake isn't useless if you study why it happened.",
+      "keywords": [
+        "mistakes",
+        "learning",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv106",
+      "theme": "student_focus",
+      "teaching": "Protect study time from unnecessary distractions.",
+      "quote": null,
+      "lesson": "Attention is one of a student's most valuable resources.",
+      "reel_hook": "Your biggest study problem may not be the syllabus. It may be your attention.",
+      "keywords": [
+        "students",
+        "focus",
+        "phone"
+      ]
+    },
+    {
+      "id": "sv107",
+      "theme": "curiosity",
+      "teaching": "Questioning and investigation deepen understanding.",
+      "quote": null,
+      "lesson": "Curiosity turns passive learning into active discovery.",
+      "reel_hook": "The smartest question in class may be the one nobody else asked.",
+      "keywords": [
+        "curiosity",
+        "learning",
+        "students"
+      ]
+    },
+    {
+      "id": "sv108",
+      "theme": "education_and_character",
+      "teaching": "Education should make a person stronger, more capable and more responsible.",
+      "quote": null,
+      "lesson": "The purpose of learning extends beyond examinations.",
+      "reel_hook": "What kind of person is your education turning you into?",
+      "keywords": [
+        "education",
+        "character",
+        "students"
+      ]
+    },
+    {
+      "id": "sv109",
+      "theme": "independent_learning",
+      "teaching": "Develop the ability to learn independently rather than depending permanently on instruction.",
+      "quote": null,
+      "lesson": "Learning how to learn creates long-term independence.",
+      "reel_hook": "The best teacher eventually makes you capable of learning without them.",
+      "keywords": [
+        "learning",
+        "independence",
+        "education"
+      ]
+    },
+    {
+      "id": "sv110",
+      "theme": "knowledge_application",
+      "teaching": "Knowledge becomes more valuable when applied to real situations.",
+      "quote": null,
+      "lesson": "Practice converts theory into capability.",
+      "reel_hook": "Knowing the syntax isn't the same as knowing how to build something.",
+      "keywords": [
+        "knowledge",
+        "practice",
+        "students"
+      ]
+    },
+    {
+      "id": "sv111",
+      "theme": "digital_distraction",
+      "teaching": "Uncontrolled attention can be captured by external stimuli.",
+      "quote": null,
+      "lesson": "Modern distractions make mental discipline even more important.",
+      "reel_hook": "Your phone doesn't need to control your attention just because it can.",
+      "keywords": [
+        "phone",
+        "distraction",
+        "attention"
+      ]
+    },
+    {
+      "id": "sv112",
+      "theme": "social_media",
+      "teaching": "External comparison can weaken self-confidence and distract from personal development.",
+      "quote": null,
+      "lesson": "Develop yourself instead of constantly measuring yourself against others.",
+      "reel_hook": "You're comparing your behind-the-scenes with somebody else's highlight reel.",
+      "keywords": [
+        "social-media",
+        "comparison",
+        "confidence"
+      ]
+    },
+    {
+      "id": "sv113",
+      "theme": "instant_gratification",
+      "teaching": "Constant pursuit of immediate pleasure can weaken sustained discipline.",
+      "quote": null,
+      "lesson": "Long-term goals often require delayed gratification.",
+      "reel_hook": "Your future is competing with everything that feels good for five seconds.",
+      "keywords": [
+        "discipline",
+        "dopamine",
+        "focus"
+      ]
+    },
+    {
+      "id": "sv114",
+      "theme": "attention_economy",
+      "teaching": "Protecting attention is essential when external systems compete for it.",
+      "quote": null,
+      "lesson": "Intentional attention creates freedom.",
+      "reel_hook": "Who gets to decide what you think about today?",
+      "keywords": [
+        "attention",
+        "focus",
+        "digital-life"
+      ]
+    },
+    {
+      "id": "sv115",
+      "theme": "modern_success",
+      "teaching": "External achievement should be balanced with inner development.",
+      "quote": null,
+      "lesson": "A successful life requires more than visible accomplishments.",
+      "reel_hook": "You can win the race and still arrive at the wrong destination.",
+      "keywords": [
+        "success",
+        "balance",
+        "purpose"
+      ]
+    },
+    {
+      "id": "sv116",
+      "theme": "career",
+      "teaching": "Choose work that allows you to develop your abilities and contribute meaningfully.",
+      "quote": null,
+      "lesson": "Career decisions should consider purpose and growth.",
+      "reel_hook": "Don't only ask, 'What job pays me?' Ask, 'What kind of person will this work make me?'",
+      "keywords": [
+        "career",
+        "purpose",
+        "work"
+      ]
+    },
+    {
+      "id": "sv117",
+      "theme": "competition",
+      "teaching": "Competition can become unhealthy when it turns into obsession with another person's success.",
+      "quote": null,
+      "lesson": "Focus primarily on developing your own capacity.",
+      "reel_hook": "The person you need to beat most is yesterday's version of yourself.",
+      "keywords": [
+        "competition",
+        "comparison",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv118",
+      "theme": "ambition_and_service",
+      "teaching": "Ambition can become more meaningful when connected to service.",
+      "quote": null,
+      "lesson": "Achievement can create opportunities to help others.",
+      "reel_hook": "What if your ambition wasn't only about becoming powerful, but becoming useful?",
+      "keywords": [
+        "ambition",
+        "service",
+        "leadership"
+      ]
+    },
+    {
+      "id": "sv119",
+      "theme": "wealth_and_purpose",
+      "teaching": "Material resources can be used constructively when they serve a larger purpose.",
+      "quote": null,
+      "lesson": "The value of wealth depends partly on how it is used.",
+      "reel_hook": "Money becomes more powerful when it stops being only about you.",
+      "keywords": [
+        "wealth",
+        "service",
+        "purpose"
+      ]
+    },
+    {
+      "id": "sv120",
+      "theme": "meaning",
+      "teaching": "A meaningful life combines personal development with contribution.",
+      "quote": null,
+      "lesson": "Purpose connects growth with service.",
+      "reel_hook": "Maybe success isn't just becoming more. Maybe it's becoming more useful.",
+      "keywords": [
+        "meaning",
+        "purpose",
+        "service"
+      ]
+    },
+    {
+      "id": "sv121",
+      "theme": "courageous_start",
+      "teaching": "Beginning is often more important than waiting for perfect confidence.",
+      "quote": null,
+      "lesson": "Action can create confidence.",
+      "reel_hook": "Confidence doesn't always come before action. Sometimes action creates it.",
+      "keywords": [
+        "courage",
+        "confidence",
+        "action"
+      ]
+    },
+    {
+      "id": "sv122",
+      "theme": "fear_of_failure",
+      "teaching": "Fear of failure should not prevent sincere effort.",
+      "quote": null,
+      "lesson": "Trying creates experience even when the result is imperfect.",
+      "reel_hook": "Failure hurts. Regret can hurt longer.",
+      "keywords": [
+        "failure",
+        "fear",
+        "action"
+      ]
+    },
+    {
+      "id": "sv123",
+      "theme": "rejection",
+      "teaching": "Rejection does not automatically prove that your larger purpose is wrong.",
+      "quote": null,
+      "lesson": "Separate one outcome from your overall worth.",
+      "reel_hook": "Someone saying no doesn't mean your potential disappeared.",
+      "keywords": [
+        "rejection",
+        "resilience",
+        "confidence"
+      ]
+    },
+    {
+      "id": "sv124",
+      "theme": "setbacks",
+      "teaching": "A setback can reveal what needs to be strengthened.",
+      "quote": null,
+      "lesson": "Use difficulty diagnostically.",
+      "reel_hook": "Instead of asking 'Why me?', ask 'What is this teaching me?'",
+      "keywords": [
+        "setback",
+        "learning",
+        "resilience"
+      ]
+    },
+    {
+      "id": "sv125",
+      "theme": "adversity",
+      "teaching": "Adversity can reveal and develop qualities that comfort does not require.",
+      "quote": null,
+      "lesson": "Hard situations can develop courage and patience.",
+      "reel_hook": "Some qualities only appear when life stops being comfortable.",
+      "keywords": [
+        "adversity",
+        "strength",
+        "character"
+      ]
+    },
+    {
+      "id": "sv126",
+      "theme": "comfort_zone",
+      "teaching": "Growth often requires moving beyond familiar patterns.",
+      "quote": null,
+      "lesson": "Avoiding every difficulty can limit development.",
+      "reel_hook": "The comfort zone feels safe because nothing new is being demanded from you.",
+      "keywords": [
+        "comfort-zone",
+        "growth",
+        "courage"
+      ]
+    },
+    {
+      "id": "sv127",
+      "theme": "courage_and_truth",
+      "teaching": "Truth requires courage when it conflicts with convenience.",
+      "quote": null,
+      "lesson": "Integrity is tested when honesty becomes difficult.",
+      "reel_hook": "The easiest answer isn't always the honest one.",
+      "keywords": [
+        "truth",
+        "courage",
+        "integrity"
+      ]
+    },
+    {
+      "id": "sv128",
+      "theme": "fear_of_change",
+      "teaching": "Fear of change can keep a person attached to limiting patterns.",
+      "quote": null,
+      "lesson": "Growth requires openness to transformation.",
+      "reel_hook": "Sometimes the thing you're protecting is the thing keeping you stuck.",
+      "keywords": [
+        "change",
+        "fear",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv129",
+      "theme": "adaptation",
+      "teaching": "Respond intelligently to changing circumstances while preserving your principles.",
+      "quote": null,
+      "lesson": "Flexibility and integrity can coexist.",
+      "reel_hook": "Change your strategy without abandoning your values.",
+      "keywords": [
+        "adaptation",
+        "values",
+        "resilience"
+      ]
+    },
+    {
+      "id": "sv130",
+      "theme": "hope",
+      "teaching": "Maintain faith in the possibility of growth even during difficult periods.",
+      "quote": null,
+      "lesson": "Hope supports continued effort.",
+      "reel_hook": "A bad chapter is not evidence that the whole story is bad.",
+      "keywords": [
+        "hope",
+        "resilience",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv131",
+      "theme": "compassionate_strength",
+      "teaching": "Strength should make a person more capable of helping others.",
+      "quote": null,
+      "lesson": "Power has greater value when used constructively.",
+      "reel_hook": "The point of becoming stronger isn't to make everyone else feel weaker.",
+      "keywords": [
+        "strength",
+        "compassion",
+        "service"
+      ]
+    },
+    {
+      "id": "sv132",
+      "theme": "kindness",
+      "teaching": "Kindness should become practical action rather than remain only an emotion.",
+      "quote": null,
+      "lesson": "Compassion is strongest when expressed through behavior.",
+      "reel_hook": "Feeling bad for someone is easy. Helping them is the real test.",
+      "keywords": [
+        "kindness",
+        "compassion",
+        "action"
+      ]
+    },
+    {
+      "id": "sv133",
+      "theme": "empathy",
+      "teaching": "Understanding another person's situation can inspire more effective service.",
+      "quote": null,
+      "lesson": "Compassion requires attention to the actual needs of others.",
+      "reel_hook": "Helping isn't about giving what you want to give; it's about understanding what they need.",
+      "keywords": [
+        "empathy",
+        "service",
+        "humanity"
+      ]
+    },
+    {
+      "id": "sv134",
+      "theme": "respect",
+      "teaching": "Treat people with dignity regardless of their social position.",
+      "quote": null,
+      "lesson": "Respect should not depend on status.",
+      "reel_hook": "Watch how someone treats a person who has nothing to offer them.",
+      "keywords": [
+        "respect",
+        "dignity",
+        "character"
+      ]
+    },
+    {
+      "id": "sv135",
+      "theme": "forgiveness",
+      "teaching": "Freedom from resentment can reduce the hold of past events over the mind.",
+      "quote": null,
+      "lesson": "Forgiveness can be part of inner freedom.",
+      "reel_hook": "Holding onto anger can keep yesterday controlling today.",
+      "keywords": [
+        "forgiveness",
+        "anger",
+        "freedom"
+      ]
+    },
+    {
+      "id": "sv136",
+      "theme": "anger_control",
+      "teaching": "Uncontrolled anger can weaken judgment and self-mastery.",
+      "quote": null,
+      "lesson": "Strength includes the ability to pause before reacting.",
+      "reel_hook": "The five seconds after an insult can reveal your entire level of self-control.",
+      "keywords": [
+        "anger",
+        "self-control",
+        "mind"
+      ]
+    },
+    {
+      "id": "sv137",
+      "theme": "jealousy",
+      "teaching": "Comparison and jealousy distract from personal development.",
+      "quote": null,
+      "lesson": "Use another person's success as inspiration rather than as a measure of your worth.",
+      "reel_hook": "Someone else's success doesn't subtract from your potential.",
+      "keywords": [
+        "jealousy",
+        "comparison",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv138",
+      "theme": "envy",
+      "teaching": "Envy can be transformed by focusing on self-development and appreciation.",
+      "quote": null,
+      "lesson": "Turn comparison into motivation.",
+      "reel_hook": "Instead of asking 'Why them?', ask 'What can I learn?'",
+      "keywords": [
+        "envy",
+        "comparison",
+        "learning"
+      ]
+    },
+    {
+      "id": "sv139",
+      "theme": "gratitude",
+      "teaching": "Recognizing what is already present can reduce endless dissatisfaction.",
+      "quote": null,
+      "lesson": "Contentment creates mental space for growth.",
+      "reel_hook": "You can chase improvement without becoming blind to what you already have.",
+      "keywords": [
+        "gratitude",
+        "contentment",
+        "growth"
+      ]
+    },
+    {
+      "id": "sv140",
+      "theme": "service_without_ego",
+      "teaching": "Service becomes deeper when it is not primarily about receiving recognition.",
+      "quote": null,
+      "lesson": "Help because helping is worthwhile.",
+      "reel_hook": "Do good once without posting it. Notice how it feels.",
+      "keywords": [
+        "service",
+        "ego",
+        "selflessness"
+      ]
+    },
+    {
+      "id": "sv141",
+      "theme": "universal_truth",
+      "teaching": "Truth can be approached through different intellectual and spiritual paths.",
+      "quote": "Truth can be stated in a thousand different ways.",
+      "lesson": "Different expressions can point toward shared principles.",
+      "reel_hook": "Different languages can describe the same sunrise.",
+      "keywords": [
+        "truth",
+        "diversity",
+        "perspective"
+      ]
+    },
+    {
+      "id": "sv142",
+      "theme": "religious_harmony",
+      "teaching": "Respect different religions and spiritual traditions.",
+      "quote": null,
+      "lesson": "Harmony grows when conviction does not require hostility.",
+      "reel_hook": "You don't need to hate another path to love your own.",
+      "keywords": [
+        "religion",
+        "harmony",
+        "tolerance"
+      ]
+    },
+    {
+      "id": "sv143",
+      "theme": "pluralism",
+      "teaching": "Different approaches can be suited to different individuals.",
+      "quote": null,
+      "lesson": "One method does not necessarily work identically for everyone.",
+      "reel_hook": "The path that changes your friend may not be the path that changes you.",
+      "keywords": [
+        "pluralism",
+        "individuality",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "sv144",
+      "theme": "four_paths",
+      "teaching": "Work, devotion, knowledge and meditation can be understood as different approaches to spiritual development.",
+      "quote": null,
+      "lesson": "Different personalities can approach growth through different strengths.",
+      "reel_hook": "There isn't only one way to become a better human being.",
+      "keywords": [
+        "Karma-Yoga",
+        "Bhakti-Yoga",
+        "Jnana-Yoga",
+        "Raja-Yoga"
+      ]
+    },
+    {
+      "id": "sv145",
+      "theme": "karma_yoga",
+      "teaching": "Selfless work can become a path toward freedom.",
+      "quote": null,
+      "lesson": "Work can be spiritual when performed without narrow selfish attachment.",
+      "reel_hook": "What if your ordinary work could become a training ground for character?",
+      "keywords": [
+        "Karma-Yoga",
+        "work",
+        "selflessness"
+      ]
+    },
+    {
+      "id": "sv146",
+      "theme": "bhakti",
+      "teaching": "Devotion can direct emotional energy toward a higher ideal.",
+      "quote": null,
+      "lesson": "Love and devotion can become forces for transformation.",
+      "reel_hook": "What happens when emotion becomes devotion to something higher than yourself?",
+      "keywords": [
+        "Bhakti",
+        "devotion",
+        "love"
+      ]
+    },
+    {
+      "id": "sv147",
+      "theme": "jnana",
+      "teaching": "Knowledge seeks to understand the deeper nature of self and reality.",
+      "quote": null,
+      "lesson": "Inquiry can become a path toward self-understanding.",
+      "reel_hook": "The biggest question isn't 'What do I have?' but 'Who am I?'",
+      "keywords": [
+        "Jnana",
+        "knowledge",
+        "self"
+      ]
+    },
+    {
+      "id": "sv148",
+      "theme": "raja_yoga",
+      "teaching": "Mental concentration and meditation provide a practical path for training the mind.",
+      "quote": null,
+      "lesson": "The mind can be approached through disciplined practice.",
+      "reel_hook": "Your mind is an instrument. Raja-Yoga asks you to learn how to use it.",
+      "keywords": [
+        "Raja-Yoga",
+        "meditation",
+        "mind"
+      ]
+    },
+    {
+      "id": "sv149",
+      "theme": "yoga_unity",
+      "teaching": "Different yogic paths ultimately point toward a common spiritual goal.",
+      "quote": null,
+      "lesson": "Different methods can converge in deeper realization.",
+      "reel_hook": "Different roads can lead toward the same mountain.",
+      "keywords": [
+        "Yoga",
+        "unity",
+        "spirituality"
+      ]
+    },
+    {
+      "id": "sv150",
+      "theme": "practical_spirituality",
+      "teaching": "Spiritual principles should influence everyday conduct.",
+      "quote": null,
+      "lesson": "Spirituality should be visible in how you work and treat people.",
+      "reel_hook": "If spirituality never changes how you treat people, what has it changed?",
+      "keywords": [
+        "spirituality",
+        "character",
+        "service"
+      ]
+    },
+    {
+      "id": "sv151",
+      "theme": "inner_work",
+      "teaching": "External change becomes more sustainable when accompanied by inner transformation.",
+      "quote": null,
+      "lesson": "Work on the source of behavior, not only its appearance.",
+      "reel_hook": "Changing your surroundings won't always fix patterns you carry inside.",
+      "keywords": [
+        "inner-work",
+        "growth",
+        "self-awareness"
+      ]
+    },
+    {
+      "id": "sv152",
+      "theme": "self_mastery",
+      "teaching": "The highest form of strength involves mastery over one's own tendencies.",
+      "quote": null,
+      "lesson": "Self-mastery creates independence.",
+      "reel_hook": "If your impulses make every decision for you, who is actually in control?",
+      "keywords": [
+        "self-mastery",
+        "discipline",
+        "freedom"
+      ]
+    },
+    {
+      "id": "sv153",
+      "theme": "inner_freedom",
+      "teaching": "A person becomes freer as dependence on external approval and possessions decreases.",
+      "quote": null,
+      "lesson": "Freedom is partly an internal condition.",
+      "reel_hook": "Imagine waking up without needing everyone to approve of you.",
+      "keywords": [
+        "freedom",
+        "approval",
+        "detachment"
+      ]
+    },
+    {
+      "id": "sv154",
+      "theme": "fear_and_attachment",
+      "teaching": "Attachment can create fear of loss.",
+      "quote": null,
+      "lesson": "Reducing unhealthy attachment can reduce fear.",
+      "reel_hook": "Sometimes fear isn't about losing something. It's about being attached to it.",
+      "keywords": [
+        "fear",
+        "attachment",
+        "freedom"
+      ]
+    },
+    {
+      "id": "sv155",
+      "theme": "calmness",
+      "teaching": "Calmness strengthens the ability to act intelligently.",
+      "quote": null,
+      "lesson": "A calm mind can respond more effectively than a reactive one.",
+      "reel_hook": "The calmest person in the room may be the one seeing the clearest.",
+      "keywords": [
+        "calm",
+        "mind",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "sv156",
+      "theme": "decision_making",
+      "teaching": "Clear thinking becomes easier when the mind is not dominated by uncontrolled emotion.",
+      "quote": null,
+      "lesson": "Pause before allowing emotion to make permanent decisions.",
+      "reel_hook": "Never let a five-minute emotion make a five-year decision.",
+      "keywords": [
+        "decisions",
+        "emotion",
+        "mind"
+      ]
+    },
+    {
+      "id": "sv157",
+      "theme": "clarity",
+      "teaching": "Concentration and self-awareness help clarify priorities.",
+      "quote": null,
+      "lesson": "A focused mind can distinguish essential goals from distractions.",
+      "reel_hook": "You don't always need more options. You may need more clarity.",
+      "keywords": [
+        "clarity",
+        "focus",
+        "priorities"
+      ]
+    },
+    {
+      "id": "sv158",
+      "theme": "purposeful_life",
+      "teaching": "Life becomes more meaningful when effort is organized around a worthwhile ideal.",
+      "quote": null,
+      "lesson": "Purpose gives direction to energy.",
+      "reel_hook": "A busy life isn't automatically a meaningful life.",
+      "keywords": [
+        "purpose",
+        "meaning",
+        "goals"
+      ]
+    },
+    {
+      "id": "sv159",
+      "theme": "human_potential",
+      "teaching": "Human beings can develop beyond their present limitations.",
+      "quote": null,
+      "lesson": "Do not treat your current state as your permanent identity.",
+      "reel_hook": "Your current limits may simply be the limits of your current training.",
+      "keywords": [
+        "potential",
+        "growth",
+        "confidence"
+      ]
+    },
+    {
+      "id": "sv160",
+      "theme": "divinity_of_man",
+      "teaching": "Recognizing human potential can transform how a person approaches life and service.",
+      "quote": "Oh, how calm would be the work of one who really understood the divinity of man!",
+      "lesson": "Seeing deeper potential can create confidence, responsibility and compassion.",
+      "reel_hook": "Imagine treating yourself and others as people with enormous unrealized potential.",
+      "keywords": [
+        "divinity",
+        "humanity",
+        "potential",
+        "service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "d226a2a4-4981-40a4-8598-9e657d5e1f24": {
+        "generation_id": "d226a2a4-4981-40a4-8598-9e657d5e1f24",
+        "user_prompt": "Create a teaching reel about courage based on Swami Vivekananda",
+        "duration": 45,
+        "language": "English",
+        "style": "storytelling",
+        "status": "failed",
+        "created_at": "2026-10-06 14:25:48.589481",
+        "error_message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "updated_at": "2026-10-06 14:25:50.612636"
+    }
+}

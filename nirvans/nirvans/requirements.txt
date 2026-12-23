@@ -1,0 +1,9 @@
+# Core runtime - these three are all the platform needs.
+Flask>=3.0
+scikit-learn>=1.3
+numpy>=1.24
+
+# Optional. Install only if you want the extra capability.
+#   pypdf>=4.0                 -> generate quizzes from PDF uploads
+#   sentence-transformers>=2.2 -> upgrade the semantic index to transformer embeddings
+#                                 (the platform runs fully without it)
